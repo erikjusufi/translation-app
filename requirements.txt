@@ -1,0 +1,21 @@
+# Core dependencies
+pillow>=10.0.0
+pytesseract>=0.3.10
+requests>=2.31.0
+
+# Translation - Argos (lightweight, default)
+argostranslate>=1.9.0
+
+# Translation - Transformers (MarianMT, M2M-100)
+transformers>=4.35.0
+sentencepiece>=0.1.99
+torch>=2.0.0
+
+# Language detection
+langdetect>=1.0.9
+
+# LLM Rephrasing (optional - install separately if needed)
+# pip install llama-cpp-python
+# Requires C++ compiler: sudo apt install build-essential
+
+# Note: tkinter is included with Python standard library
